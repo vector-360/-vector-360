@@ -6,10 +6,10 @@ My current focus is frontend development, particularly with JavaScript and React
 
 🛠️ Technologies & Tools
 
-- Languages: HTML, CSS, JavaScript, TypeScript
-- Frontend: React, Next.js, Tailwind CSS
+- Languages: HTML, CSS, JavaScript
+- Frontend: React, Tailwind CSS
 - Tools: Git, GitHub, VS Code
-- Currently exploring: Backend development and full-stack engineering
+- Currently Learning: TypeScript, Next.js, Backend Development and Full-stack engineering.
 
 🚀 What I'm Working Towards
 
